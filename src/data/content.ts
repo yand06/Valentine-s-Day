@@ -4,7 +4,7 @@ export const personalData = {
   hero: {
     title: "Happy Valentine",
     subtitle: "Every moment with you is my favorite memory",
-    musicUrl: "/valentine-song.mp3" // Pastikan file ini ada di folder public
+    musicUrl: "/images/valentine-song.mp3" // Pastikan file ini ada di folder public
   },
   closing: {
     title: "To Be Continued...",
